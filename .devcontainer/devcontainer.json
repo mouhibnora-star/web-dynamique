@@ -1,5 +1,5 @@
 {
-  "name": "Cours JSP",
+  "name": "Cours JSP - Java 17 et Tomcat 9",
   "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
@@ -13,5 +13,6 @@
       "label": "Application JSP",
       "onAutoForward": "openBrowser"
     }
-  }
+  },
+  "postCreateCommand": "bash .devcontainer/setup-tomcat.sh"
 }
